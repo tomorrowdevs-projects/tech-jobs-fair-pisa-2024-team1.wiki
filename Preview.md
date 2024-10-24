@@ -12,6 +12,8 @@ TreeTracker is an innovative mobile and web application that revolutionizes how 
 - Easy-to-navigate interface with search functionality
 - Quick access to nearby green areas and individual trees
 
+![home](https://github.com/user-attachments/assets/772b9021-9b7c-4067-bde6-b687749c39bf)
+
 ### 🌳 Comprehensive Tree Profiles
 - Individual tree tracking with detailed information:
   - Species identification (like the majestic "Salice" willow)
@@ -25,6 +27,8 @@ TreeTracker is an innovative mobile and web application that revolutionizes how 
 - Status tracking for each area
 - Maintenance scheduling
 - Historical report logging
+
+![home show trees](https://github.com/user-attachments/assets/0488250b-2c58-4df0-b49c-2b03d03bac0a)
 
 ### 📱 User-Friendly Reporting System
 - Quick and easy problem reporting
@@ -44,9 +48,8 @@ TreeTracker is an innovative mobile and web application that revolutionizes how 
 
 ![modal tree](https://github.com/user-attachments/assets/73ab6c5c-fa7c-42b4-b54f-fa56fc8be2f5)
 
-![home show trees](https://github.com/user-attachments/assets/0488250b-2c58-4df0-b49c-2b03d03bac0a)
 
-![home](https://github.com/user-attachments/assets/772b9021-9b7c-4067-bde6-b687749c39bf)
+
 
 ## Perfect For:
 - 🏢 Municipal Authorities
