@@ -22,6 +22,9 @@ TreeTracker is an innovative mobile and web application that revolutionizes how 
   - Latest inspection reports
   - High-quality visual documentation
 
+![modal tree](https://github.com/user-attachments/assets/73ab6c5c-fa7c-42b4-b54f-fa56fc8be2f5)
+
+
 ### 🏰 Garden & Park Management
 - Complete green space oversight (like "Giardino delle Rose")
 - Status tracking for each area
@@ -45,11 +48,6 @@ TreeTracker is an innovative mobile and web application that revolutionizes how 
 - One-click directions to any tree or garden
 - Maintenance tools access
 - Real-time status updates
-
-![modal tree](https://github.com/user-attachments/assets/73ab6c5c-fa7c-42b4-b54f-fa56fc8be2f5)
-
-
-
 
 ## Perfect For:
 - 🏢 Municipal Authorities
