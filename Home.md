@@ -268,3 +268,4 @@ Mitigation: Pair programming and knowledge sharing sessions
 
 Integration challenges between frontend and backend
 
+![Screenshot from 2024-10-24 12-07-00](https://github.com/user-attachments/assets/d97c6ac0-8d85-437a-b78f-a3155e390388)
